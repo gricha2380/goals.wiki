@@ -7,6 +7,10 @@ Sunday, October 1, 2017<br>
 
 This was relevant for the "learn more" modal, where I tried using :after to apply a background overlay. I was stumped because the overlay was covering the modal contents. My workaround was to take the absolute positioning and styling of the modal block and apply it to an inner div instead. Then, with the pseudo class still applied to the outer modal block, I used :after to apply the overlay.
 
+### Pseudo class event listeners in Javascript
+Sunday, October 1, 2017<br>
+Apparently you can't apply event listeners to pseudo elements. That means you can't easily make a modal disappear when the BG is clicked.
+
 ### Prepending elements in Javascript
 Sunday, October 1, 2017<br>
 Javascript has an append child method through .appendChild(newDiv), however there is no equivalent .prependChild(). I learned that it can be achieved with .insertBefore( newDiv, selection.firstChild ).
