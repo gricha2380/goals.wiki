@@ -1,0 +1,12 @@
+Welcome to the Goals development wiki!
+
+## **Lessons learned**
+### CSS Pseudo Class for modals
+Sunday, October 1, 2017
+:before and :after don't work the way I assumed they did. They add the pseudo element as either the last or first child of the parent, they don't actually go before or after the element. 
+
+This was relevant for the "learn more" modal, where I tried using :after to apply a background overlay. I was stumped because the overlay was covering the modal contents. My workaround was to take the absolute positioning and styling of the modal block and apply it to an inner div instead. Then, with the pseudo class still applied to the outer modal block, I used :after to apply the overlay.
+
+### Prepending elements in Javascript
+Sunday, October 1, 2017
+Javascript has an append child method through .appendChild(newDiv), however there is no equivalent .prependChild(). I learned that it can be achieved with .insertBefore( newDiv, selection.firstChild ).
