@@ -14,3 +14,7 @@ Apparently you can't apply event listeners to pseudo elements. That means you ca
 ### Prepending elements in Javascript
 Sunday, October 1, 2017<br>
 Javascript has an append child method through .appendChild(newDiv), however there is no equivalent .prependChild(). I learned that it can be achieved with .insertBefore( newDiv, selection.firstChild ).
+
+### Removing classes for multiple elements in Javascript
+Sunday, October 1, 2017<br>
+Lesson learned: querySelector() only selects one element at a time. Even if you input a query that applies to multiple items, it only grabs the first. The way around that is querySelectorAll(). This will produce an array of values so you have to (annoyingly) loop through the results to perform any desired action. It was relevant when I built a tab toggle, removing active class from all other elements.
