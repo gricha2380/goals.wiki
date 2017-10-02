@@ -18,3 +18,8 @@ Javascript has an append child method through .appendChild(newDiv), however ther
 ### Removing classes for multiple elements in Javascript
 Sunday, October 1, 2017<br>
 Lesson learned: querySelector() only selects one element at a time. Even if you input a query that applies to multiple items, it only grabs the first. The way around that is querySelectorAll(). This will produce an array of values so you have to (annoyingly) loop through the results to perform any desired action. It was relevant when I built a tab toggle, removing active class from all other elements.
+
+### Local server
+Sunday, October 1, 2017<br>
+The easiest way I've found to run a local server is to install `npm install -g http-server`. Once installed, if already in a directory, a server can be launched with just the command `http-server`. It can also be run with more options: `http-server [path] [options]`
+Example: `http-server ~ -p 2380`
